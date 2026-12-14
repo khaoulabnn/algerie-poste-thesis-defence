@@ -1,0 +1,16 @@
+Photo and logo sources (all images viewed and checked before use)
+
+grande-poste.jpg        Alger Grande-Poste (dusk). Poudou99, CC BY 3.0, Wikimedia Commons
+                        https://commons.wikimedia.org/wiki/File:Alger_Grande-Poste_IMG_0875.JPG
+grande-poste-b.jpg      The Great Post Office, Algiers. Idir Amokrane, CC BY-SA 4.0, Wikimedia Commons
+                        https://commons.wikimedia.org/wiki/File:The_Great_Post_Office.jpg
+arches.jpg              Grande Poste d'Alger, arches of the facade. Xiaotong Gao, CC BY-SA 3.0, Wikimedia Commons
+entrance.jpg            Grande Poste d'Alger, main entrance. Xiaotong Gao, CC BY-SA 3.0, Wikimedia Commons
+branch-modern.jpg       Algérie Poste main office, Blida. habib kaki, CC BY 3.0, Wikimedia Commons
+                        https://commons.wikimedia.org/wiki/File:La_poste_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF_-_panoramio_(3).jpg
+branch-customers.jpg    Customers outside the Algérie Poste office, Tébessa (Draa Limam). Magharebia, CC BY 2.0, Wikimedia Commons
+                        https://commons.wikimedia.org/wiki/File:Bureau_d%27Alg%C3%A9rie_Poste.jpg
+edahabia-card.png       Edahabia Classic card visual, cropped from Algérie Poste's own site (poste.dz)
+ap-logo-w.svg           Algérie Poste logo, rebuilt unchanged from the path data in poste.dz's own header SVG (white version)
+
+Note: the Grande Poste is the historic central post office of Algiers; captions describe it as such.
